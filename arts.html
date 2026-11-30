@@ -3,18 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NTRCA আর্টস বিভাগ বই সেট – Boibari.com</title>
+    <title>NTRCA মানবিক বিভাগ বই সেট – Boibari.com</title>
     <meta
       name="description"
-      content="আর্টস বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে - Boibari.com"
+      content="মানবিক বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে - Boibari.com"
     />
     <meta
       property="og:title"
-      content="NTRCA আর্টস বিভাগ বই সেট – Boibari.com"
+      content="NTRCA মানবিক বিভাগ বই সেট – Boibari.com"
     />
     <meta
       property="og:description"
-      content="আর্টস বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে - Boibari.com"
+      content="মানবিক বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে - Boibari.com"
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -30,7 +30,10 @@
       href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
     <style>
       *,
       *::before,
@@ -134,9 +137,6 @@
           transform: translateY(-5px) scale(1.02);
         }
       }
-      .animate-float-pulse {
-        animation: floatPulse 3.5s ease-in-out infinite;
-      }
 
       /* ══ CARD SLOW FADE UP ══ */
       .scroll-fade-up {
@@ -159,11 +159,11 @@
       .urgency-bar {
         background: #cd2a3d;
         color: #fff;
-        padding: 8px 36px 8px 8px;
+        padding: 7px 30px 7px 6px;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 13px;
+        font-size: 11px;
         font-weight: 800;
         position: sticky;
         top: 0;
@@ -178,8 +178,8 @@
       .urgency-inner {
         display: flex;
         align-items: center;
-        gap: 6px;
-        flex-wrap: wrap;
+        gap: 5px;
+        flex-wrap: nowrap;
         justify-content: center;
         margin: 0 auto;
         text-align: center;
@@ -195,14 +195,15 @@
         align-items: center;
         gap: 4px;
         flex-shrink: 0;
+        white-space: nowrap;
       }
       .urgency-timer {
         background: rgba(255, 255, 255, 0.18);
         border: 1px solid rgba(255, 255, 255, 0.35);
-        padding: 3px 12px;
+        padding: 2px 7px;
         border-radius: 20px;
         font-weight: 800;
-        font-size: 12.5px;
+        font-size: 10.5px;
         display: flex;
         align-items: center;
         gap: 4px;
@@ -217,10 +218,10 @@
       .urgency-btn {
         background: #fff;
         color: var(--g-700);
-        padding: 5px 12px;
+        padding: 4px 9px;
         border-radius: 20px;
         font-weight: 800;
-        font-size: 13px;
+        font-size: 11px;
         display: inline-flex;
         align-items: center;
         gap: 4px;
@@ -251,7 +252,7 @@
         justify-content: center;
         cursor: pointer;
         position: absolute;
-        right: 12px;
+        right: 6px;
         top: 50%;
         transform: translateY(-50%);
         transition: 0.2s;
@@ -629,13 +630,13 @@
         transform: rotate(-12deg);
       }
       .prod-sale {
-        font-size: 18px;
+        font-size: 19px;
         font-weight: 800;
         color: var(--g-700);
       }
       @media (min-width: 640px) {
         .prod-sale {
-          font-size: 20px;
+          font-size: 21px;
         }
       }
       .prod-add-btn {
@@ -1297,8 +1298,9 @@
         display: none;
         position: fixed;
         inset: 0;
-        background: rgba(122, 24, 41, 0.6);
+        background: transparent;
         backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
         z-index: 9999;
         align-items: center;
         justify-content: center;
@@ -1492,6 +1494,27 @@
           grid-template-columns: 1fr;
         }
       }
+      /* ===== Mobile readability ===== */
+      @media (max-width: 767px) {
+        body { overflow-wrap: break-word; }
+        .hero-sec { padding-top: 20px !important; }
+        .hero-sec h1 { font-size: clamp(23px, 7vw, 32px) !important; line-height: 1.4 !important; text-wrap: balance; }
+        .hero-sec p { font-size: 15px !important; line-height: 1.7 !important; }
+        .hero-sec p > span { font-size: 16.5px !important; }
+        .hero-sec .float-badge { font-size: 13px !important; }
+        .hero-sec ul li { font-size: 13.5px !important; line-height: 1.5 !important; }
+        .sec-h2 { font-size: clamp(22px, 6.4vw, 28px) !important; line-height: 1.4 !important; text-wrap: balance; }
+        .sec-desc { font-size: 15px !important; line-height: 1.7 !important; }
+        .text-xs, .text-\[10px\], .text-\[11px\] { font-size: 13px !important; line-height: 1.6 !important; }
+        .prod-name, .co-prv { font-size: 13.5px !important; line-height: 1.5 !important; }
+        .prod-tag, .prod-hot, .co-cart-tag, .oi-tag, .oi-qty { font-size: 12px !important; }
+        .urgency-msg, .urgency-btn { font-size: 12px !important; }
+        input, textarea, select { font-size: 16px !important; }
+      }
+      @media (max-width: 359px) {
+        .hero-sec ul li { font-size: 12.5px !important; }
+        .urgency-msg, .urgency-btn { font-size: 11px !important; }
+      }
     </style>
   </head>
   <body>
@@ -1499,7 +1522,7 @@
     <div class="urgency-bar" id="urgencyBar">
       <div class="urgency-inner">
         <span class="urgency-msg" id="urgencyMsg"
-          >📚 স্টক সীমিত, আজই সেট সংগ্রহ করুন</span
+          >🔥স্টক সীমিত, আজই সংগ্রহ করুন</span
         >
         <span class="urgency-timer"
           ><span id="ubh">02</span>:<span id="ubm">45</span>:<span id="ubs"
@@ -1519,50 +1542,103 @@
     </div>
 
     <!-- ============ HERO (Video on Right, Text on Left, Order Button under Text) ============ -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12">
+    <div class="bg-gradient-to-b from-white via-[#fff8f7] to-[#fef0ee]">
+    <section class="hero-sec max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pb-16">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <!-- Left Column: Text & Order Button -->
-<div class="lg:col-span-6 text-center lg:text-left">
-  <span class="inline-flex items-center gap-1.5 bg-[#fef0ee] text-[#af2031] px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold border border-[#f9d7d3] mb-4 shadow-sm float-badge">
-    ✨ ১৯তম শিক্ষক নিবন্ধন পরীক্ষা প্রস্তুতি
-  </span>
-  <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-snug sm:leading-tight text-[#140a08] mb-4">
-    আপনি কি এবারই প্রথম NTRCA পরীক্ষা দিচ্ছেন?
-  </h1>
-  <p class="text-gray-700 font-medium text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-4 leading-relaxed">
-    মানবিক ও সামাজিক বিভাগের Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের জন্য সম্পূর্ণ প্রস্তুতি একসাথে ১০টি বই নিয়ে।
-  </p>
-  <p class="text-gray-600 text-sm sm:text-base max-w-2xl mx-auto lg:mx-0 mb-5 leading-relaxed">
-    প্রথমবার পরীক্ষা দিতে গেলে কোথা থেকে শুরু করবেন, কোন বই পড়বেন, তা নিয়ে দ্বিধা থাকা স্বাভাবিক। তাই স্কুল ও কলেজ পর্যায়ের বিষয়ভিত্তিক বইগুলো এক জায়গায় সাজানো হয়েছে। আপনার বিষয় অনুযায়ী একটি বই অথবা পুরো সেট বেছে নিতে পারবেন।
-  </p>
+        <div class="lg:col-span-6 text-center lg:text-left order-last lg:order-first">
+          <span
+            class="inline-flex items-center gap-1.5 bg-[#fef0ee] text-[#af2031] px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold border border-[#f9d7d3] mb-3 shadow-sm float-badge"
+          >
+            ১৯তম শিক্ষক নিবন্ধন পরীক্ষা প্রস্তুতি
+          </span>
+          <h1
+            class="text-[21px] min-[400px]:text-2xl sm:text-4xl md:text-5xl font-extrabold leading-snug sm:leading-tight text-[#140a08] mb-3"
+          >
+            আপনি কি এবারই প্রথম NTRCA পরীক্ষা দিচ্ছেন?
+          </h1>
+          <p
+            class="text-gray-700 font-medium text-[13px] min-[400px]:text-sm sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-3 leading-relaxed"
+          >
+            <span
+              class="font-extrabold text-[#af2031] text-[15px] min-[400px]:text-base sm:text-xl"
+              >মানবিক ও সামাজিক বিভাগের</span
+            >
+            Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের
+            জন্য সম্পূর্ণ প্রস্তুতি একসাথে ১০টি বই নিয়ে।
+          </p>
+          <p
+            class="text-gray-600 text-[12px] min-[400px]:text-[12.5px] sm:text-base max-w-2xl mx-auto lg:mx-0 mb-4 leading-relaxed"
+          >
+            প্রথমবার পরীক্ষা দিতে গেলে কোথা থেকে শুরু করবেন, কোন বই পড়বেন, তা
+            নিয়ে দ্বিধা থাকা স্বাভাবিক। তাই স্কুল ও কলেজ পর্যায়ের বিষয়ভিত্তিক
+            বইগুলো এক জায়গায় সাজানো হয়েছে। আপনার বিষয় অনুযায়ী একটি বই অথবা
+            পুরো সেট বেছে নিতে পারবেন।
+          </p>
 
-  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto lg:mx-0 mb-8 text-left text-sm sm:text-base font-semibold text-gray-800">
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> অধ্যায়ভিত্তিক বিশ্লেষণধর্মী আলোচনা</li>
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> গুরুত্বপূর্ণ MCQ সংযোজন</li>
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> স্কুল ও কলেজ পর্যায়ের বই</li>
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> প্রতিটি বই আলাদাভাবে অর্ডারের সুযোগ</li>
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> সারা বাংলাদেশে ডেলিভারি</li>
-    <li class="flex gap-2"><span class="text-[#cd2a3d]">✔</span> বই হাতে পেয়ে মূল্য পরিশোধ</li>
-  </ul>
+          <div
+            class="grid grid-cols-2 gap-x-2 min-[400px]:gap-x-3 max-w-2xl mx-auto lg:mx-0 mb-6 sm:mb-8 text-left text-[11.5px] min-[400px]:text-[12.5px] sm:text-base font-semibold text-gray-800 leading-snug"
+          >
+            <ul class="flex flex-col gap-2.5 sm:gap-3">
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> অধ্যায়ভিত্তিক
+                বিশ্লেষণধর্মী আলোচনা
+              </li>
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> গুরুত্বপূর্ণ MCQ
+                সংযোজন
+              </li>
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> স্কুল ও কলেজ
+                পর্যায়ের বই
+              </li>
+            </ul>
+            <ul class="flex flex-col gap-2.5 sm:gap-3">
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> প্রতিটি বই
+                আলাদাভাবে অর্ডারের সুযোগ
+              </li>
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> সারা বাংলাদেশে
+                ডেলিভারি
+              </li>
+              <li class="flex gap-1.5 sm:gap-2">
+                <span class="text-[#cd2a3d] shrink-0">✔</span> বই হাতে পেয়ে মূল্য
+                পরিশোধ
+              </li>
+            </ul>
+          </div>
 
-  <div class="mb-4 w-full max-w-md mx-auto lg:mx-0">
-    <a href="#order-form" class="pulse-cta flex items-center justify-center gap-2 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl w-full bg-gradient-to-r from-[#d4304a] to-[#af2031]">
-      🛒 এখনই অর্ডার করুন
-    </a>
-  </div>
+          <div class="mb-4 w-full max-w-md mx-auto lg:mx-0">
+            <a
+              href="#order-form"
+              class="pulse-cta flex items-center justify-center gap-2 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl w-full bg-gradient-to-r from-[#d4304a] to-[#af2031]"
+            >
+              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> এখনই অর্ডার করুন
+            </a>
+          </div>
 
-  <div class="flex gap-3 w-full max-w-md mx-auto lg:mx-0">
-    <a href="tel:09644433302" class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white text-gray-800 border border-gray-200 shadow-sm transition hover:bg-black hover:text-white hover:border-black">
-      📞 ফোন করুন
-    </a>
-    <a href="https://wa.me/8801896060865" target="_blank" rel="noopener" class="bg-white text-green-600 border border-green-200 font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 shadow-sm transition hover:bg-green-600 hover:text-white hover:border-green-600">
-      <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i> হোয়াটসঅ্যাপ
-    </a>
-  </div>
-</div>
+          <div class="flex gap-3 w-full max-w-md mx-auto lg:mx-0">
+            <a
+              href="tel:09644433302"
+              class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white text-gray-800 border border-gray-200 shadow-sm transition hover:bg-black hover:text-white hover:border-black"
+            >
+              📞 ফোন করুন
+            </a>
+            <a
+              href="https://wa.me/8801896060865"
+              target="_blank"
+              rel="noopener"
+              class="bg-white text-green-600 border border-green-200 font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 shadow-sm transition hover:bg-green-600 hover:text-white hover:border-green-600"
+            >
+              <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
+              হোয়াটসঅ্যাপ
+            </a>
+          </div>
+        </div>
 
         <!-- Right Column: Video / Book Preview -->
-        <div class="lg:col-span-6 w-full animate-float-pulse">
+        <div class="lg:col-span-6 w-full order-first lg:order-last">
           <div
             id="video-player"
             class="w-full aspect-video rounded-2xl relative overflow-hidden bg-gray-900 shadow-xl border border-gray-200 cursor-pointer group"
@@ -1570,7 +1646,7 @@
           >
             <img
               src="https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/hero_arts.webp"
-              alt="NTRCA Arts Book Set"
+              alt="NTRCA মানবিক বিভাগ বই সেট"
               class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500"
             />
             <div
@@ -1596,43 +1672,21 @@
               ▶ বই সেটটির ভিডিও রিভিউ দেখতে ক্লিক করুন
             </div>
           </div>
-          <div class="mt-3 text-center font-extrabold text-[#7a1829] text-base">
-            ১০-ইন-১ আর্টস বিভাগ বই সেট
-          </div>
         </div>
       </div>
     </section>
+    </div>
 
-    <!-- ============ INTRO DESCRIPTION ============ -->
-    <section class="py-14 bg-[#fef0ee] border-y border-[#f9d7d3]">
-      <div class="max-w-4xl mx-auto px-5 text-center">
-        <h2
-          class="text-xl sm:text-2xl md:text-3xl font-extrabold mb-5 text-[#bb2c49] leading-snug"
-        >
-          আর্টস বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে
-        </h2>
-        <p
-          class="text-gray-700 leading-relaxed sm:leading-loose text-base sm:text-lg font-medium text-justify sm:text-center max-w-3xl mx-auto"
-        >
-          আপনি হয়তো NTRCA পরীক্ষা এবারই প্রথম দিবেন? আপনার সেগমেন্টে Subjective
-          ভালো বই খুঁজছেন কি? আপনি যদি এবারের আর্টস বিভাগের প্রার্থী হয়ে থাকেন,
-          তাহলে এই বইগুলো থেকে আপনার বইটি বেছে নিতে হবে। এবারের NTRCA পরীক্ষা
-          MCQ নাকি লিখিত (Written) পদ্ধতিতে হবে তা নিয়ে কর্তৃপক্ষ এখনো পর্যন্ত
-          কোনো চূড়ান্ত সিদ্ধান্ত জানায়নি তবে যেকোনো পদ্ধতির জন্যই প্রস্তুতি
-          নিশ্চিত রাখতে সৃজনশীল ও রচনামূলক (Subjective) ধাঁচের মানসম্মত বই হাতে
-          রাখা জরুরি।
-        </p>
-      </div>
-    </section>
-
+    <div class="bg-[#fef0ee]">
+    <div class="bg-white rounded-t-[28px] sm:rounded-t-[44px] border-t border-[#f9d7d3] shadow-[0_-10px_30px_-18px_rgba(175,32,49,0.25)]">
     <!-- ============ BOOK PRODUCTS GRID ============ -->
-    <section id="items" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="items" class="pt-10 sm:pt-12 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="sec-title-wrap">
         <span
           class="inline-block bg-[#fef0ee] text-[#af2031] text-xs font-bold px-4 py-1.5 rounded-full border border-[#f9d7d3] mb-2"
           >বই সেট ও একক বই</span
         >
-        <h2 class="sec-h2">আর্টস বিভাগের <span>১০টি বিষয়ভিত্তিক বই</span></h2>
+        <h2 class="sec-h2">মানবিক বিভাগের <span>১০টি বিষয়ভিত্তিক বই</span></h2>
         <p class="sec-desc">
           প্রয়োজন অনুযায়ী একটি, একাধিক বা সম্পূর্ণ সেট বেছে নিন। প্রতিটি বই
           আলাদাভাবেও অর্ডার করা যাবে।
@@ -1643,6 +1697,93 @@
         id="products-grid"
       ></div>
     </section>
+    </div>
+    </div>
+
+    <!-- ============ INTRO DESCRIPTION ============ -->
+    <section
+      class="py-12 sm:py-16 px-4"
+      style="background: linear-gradient(135deg, #7a1829 0%, #af2031 55%, #cd2a3d 100%);"
+    >
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left: Heading -->
+        <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:self-start text-center lg:text-left">
+          <span
+            class="inline-block bg-white/15 text-white border border-white/30 text-xs font-bold px-4 py-1.5 rounded-full mb-4"
+            >প্রথমবার পরীক্ষার্থীদের জন্য</span
+          >
+          <h2
+            class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white leading-snug"
+          >
+            মানবিক বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ১০টি বইয়ে
+          </h2>
+        </div>
+
+        <!-- Right: Points -->
+        <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 lg:self-stretch flex flex-col gap-3">
+          <div
+            class="flex-1 flex items-center gap-3 bg-white/10 border border-white/20 rounded-2xl p-4 backdrop-blur-sm transition-all duration-300 hover:border-white hover:shadow-[0_0_0_2px_rgba(255,255,255,0.35)]"
+          >
+            <span
+              class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
+              >১</span
+            >
+            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
+              আপনি হয়তো NTRCA পরীক্ষা এবারই প্রথম দিবেন? আপনার সেগমেন্টে Subjective ভালো বই খুঁজছেন কি?
+            </p>
+          </div>
+          <div
+            class="flex-1 flex items-center gap-3 bg-white/10 border border-white/20 rounded-2xl p-4 backdrop-blur-sm transition-all duration-300 hover:border-white hover:shadow-[0_0_0_2px_rgba(255,255,255,0.35)]"
+          >
+            <span
+              class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
+              >২</span
+            >
+            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
+              আপনি যদি এবারের মানবিক বিভাগের প্রার্থী হয়ে থাকেন, তাহলে এই বইগুলো থেকে আপনার বইটি বেছে নিতে হবে।
+            </p>
+          </div>
+          <div
+            class="flex-1 flex items-center gap-3 bg-white/10 border border-white/20 rounded-2xl p-4 backdrop-blur-sm transition-all duration-300 hover:border-white hover:shadow-[0_0_0_2px_rgba(255,255,255,0.35)]"
+          >
+            <span
+              class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
+              >৩</span
+            >
+            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
+              NTRCA পরীক্ষার পদ্ধতি (MCQ নাকি Written) এখনো চূড়ান্ত হয়নি। তাই উভয় পদ্ধতির প্রস্তুতির জন্য সৃজনশীল ও Subjective মানের বই সংগ্রহে রাখুন।
+            </p>
+          </div>
+        </div>
+
+      <!-- Order + Call + WhatsApp -->
+      <div class="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end w-full max-w-md mx-auto lg:mx-0">
+        <a
+          href="#order-form"
+          class="pulse-cta flex items-center justify-center gap-2 bg-gradient-to-r from-[#eb4d46] to-[#cd2a3d] text-white font-extrabold text-lg px-8 py-4 rounded-xl border border-white/50 shadow-xl w-full"
+        >
+          <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> এখনই অর্ডার করুন
+        </a>
+        <div class="flex gap-3 mt-3">
+          <a
+            href="tel:09644433302"
+            class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
+          >
+            📞 ফোন করুন
+          </a>
+          <a
+            href="https://wa.me/8801896060865"
+            target="_blank"
+            rel="noopener"
+            class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
+          >
+            <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
+            হোয়াটসঅ্যাপ
+          </a>
+        </div>
+      </div>
+      </div>
+    </section>
 
     <!-- ============ FEATURES SECTION ============ -->
     <section id="features" class="features-section border-y border-[#f9d7d3]">
@@ -1652,21 +1793,21 @@
             MCQ হোক বা লিখিত <span>প্রস্তুতি রাখুন নিশ্চিত</span>
           </h2>
           <p class="sec-desc">
-            পরীক্ষার ধরন যাই হোক না কেন, সৃজনশীল প্রশ্নে দক্ষতা অর্জন করাই
-            সবচেয়ে নিরাপদ প্রস্তুতি — এই বই সেট সেই লক্ষ্যেই সাজানো।
+            পরীক্ষার ধরন যাই হোক, সৃজনশীল প্রশ্নে দক্ষতাই সবচেয়ে নিরাপদ প্রস্তুতি।
           </p>
         </div>
         <div
           class="grid grid-cols-2 md:grid-cols-4 gap-4"
           id="features-grid"
         ></div>
+
       </div>
     </section>
 
     <!-- ============ CHECKOUT SECTION ============ -->
     <div id="Checkout">
       <div class="co-wrap" id="order-form">
-        <h2 class="co-heading">🛒 আপনার বই সমূহ নির্বাচন করুন</h2>
+        <h2 class="co-heading" style="display:flex;align-items:center;gap:8px"><svg fill="#cd2a3d" width="26px" height="26px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> আপনার বই সমূহ নির্বাচন করুন</h2>
         <p class="co-sub">
           যে বইগুলো নিতে চান সিলেক্ট করুন বা টিক চিহ্ন দিন, তারপর নিচে ডেলিভারি
           ঠিকানা পূরণ করুন।
@@ -1824,7 +1965,7 @@
             </p>
 
             <button class="co-btn" id="pb" onclick="placeOrder()">
-              🛒 অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
+              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
             </button>
           </div>
         </div>
@@ -1884,10 +2025,18 @@
             </p>
           </div>
           <div>
-            <h5 class="text-white text-base font-extrabold mb-3">অর্ডার তথ্য</h5>
+            <h5 class="text-white text-base font-extrabold mb-3">
+              অর্ডার তথ্য
+            </h5>
             <p class="mb-2">💵 ক্যাশ অন ডেলিভারি</p>
             <p class="mb-2">
-              <a href="https://boibari.com/privacy-policy" target="_blank" rel="noopener" class="hover:text-white transition">Privacy Policy</a>
+              <a
+                href="https://boibari.com/privacy-policy"
+                target="_blank"
+                rel="noopener"
+                class="hover:text-white transition"
+                >Privacy Policy</a
+              >
             </p>
           </div>
         </div>
@@ -1911,7 +2060,7 @@
           onclick="scrollToOrder()"
           class="sticky-order-btn pulse-cta text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 bg-gradient-to-r from-[#d4304a] to-[#af2031]"
         >
-          🛒 অর্ডার করুন
+          <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন
         </button>
       </div>
     </div>
@@ -2052,7 +2201,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (বাংলা)",
           tag: "স্কুল পর্যায়",
           price: 310,
-          orig: 450,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/bangla.webp",
           desc: "বিসিএস ক্যাডার এবং NTRCA-এর বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে রচিত এই বইটি ১৯তম শিক্ষক নিবন্ধন পরীক্ষার বাংলা বিষয়ে স্কুল পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2070,7 +2218,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ইংরেজি)",
           tag: "স্কুল পর্যায়",
           price: 380,
-          orig: 520,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/english.webp",
           desc: "বিসিএস ক্যাডার এবং NTRCA-এর বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে রচিত এই বইটি ১৯তম শিক্ষক নিবন্ধন পরীক্ষার ইংরেজি বিষয়ে স্কুল পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2088,7 +2235,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ইতিহাস)",
           tag: "কলেজ পর্যায়",
           price: 310,
-          orig: 450,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/history.webp",
           desc: "বিসিএস ক্যাডার এবং NTRCA-এর বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে রচিত এই বইটি ১৯তম শিক্ষক নিবন্ধন পরীক্ষার ইতিহাস বিষয়ে কলেজ পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2102,11 +2248,10 @@
         },
         {
           id: 4,
-          sku: "390",
+          sku: "BB19",
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ইসলামের ইতিহাস ও সংস্কৃতি)",
           tag: "কলেজ পর্যায়",
           price: 390,
-          orig: 540,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/islamic_history.webp",
           desc: "বিসিএস ক্যাডার এবং NTRCA-এর বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে রচিত এই বইটি ইসলামের ইতিহাস ও সংস্কৃতি বিষয়ে কলেজ পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2124,7 +2269,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (রাষ্ট্রবিজ্ঞান)",
           tag: "কলেজ পর্যায়",
           price: 350,
-          orig: 480,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/political_science.webp",
           desc: "বিসিএস ক্যাডার এবং NTRCA-এর বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে রচিত রাষ্ট্রবিজ্ঞান কলেজ পর্যায়ের পূর্ণাঙ্গ গাইড।",
           features: [
@@ -2141,7 +2285,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (সমাজবিজ্ঞান)",
           tag: "কলেজ পর্যায়",
           price: 310,
-          orig: 450,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/sociology.webp",
           desc: "সমাজবিজ্ঞান কলেজ পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2158,7 +2301,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (অর্থনীতি)",
           tag: "কলেজ পর্যায়",
           price: 340,
-          orig: 470,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/economics.webp",
           desc: "অর্থনীতি কলেজ পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2175,7 +2317,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ইসলাম শিক্ষা)",
           tag: "কলেজ পর্যায়",
           price: 400,
-          orig: 560,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/islamic_studies.webp",
           desc: "ইসলাম শিক্ষা কলেজ পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2192,7 +2333,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (সহকারী মৌলভী)",
           tag: "স্কুল পর্যায়",
           price: 400,
-          orig: 560,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/assistant_moulovi.webp",
           desc: "সহকারী মৌলভী (বিষয়কোড-৩৩০) স্কুল পর্যায়ের পরীক্ষার্থীদের জন্য পূর্ণাঙ্গ গাইড।",
           features: [
@@ -2209,7 +2349,6 @@
           name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (সামাজিক বিজ্ঞান)",
           tag: "স্কুল পর্যায়",
           price: 490,
-          orig: 680,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/social_science.webp",
           desc: "সামাজিক বিজ্ঞান স্কুল পর্যায়ের পরীক্ষার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি গাইড।",
           features: [
@@ -2233,7 +2372,7 @@
         },
         {
           title: "বিষয়ভিত্তিক আলাদা বই",
-          sub: "আর্টস বিভাগের প্রতিটি বিষয়ের জন্য পৃথক বই",
+          sub: "মানবিক বিভাগের প্রতিটি বিষয়ের জন্য পৃথক বই",
         },
         {
           title: "মডেল টেস্ট অন্তর্ভুক্ত",
@@ -2303,12 +2442,11 @@
           <h3 class="prod-name">${p.name}</h3>
           <div class="prod-tag">${p.tag}</div>
           <div class="prod-price-row">
-            ${p.orig ? `<span class="prod-orig">৳${p.orig}</span>` : ""}
-            <span class="prod-sale">৳${p.price}</span>
-          </div>
+  <span class="prod-sale">৳${p.price}</span>
+</div>
           <div class="prod-action-row">
             <button class="prod-add-btn ${isSel ? "added" : ""}" id="pbtn-${p.id}" onclick="toggleFromCard(${p.id})">
-              <span>${isSel ? "✖ রিমুভ" : "🛒 কার্টে যোগ করুন"}</span>
+              <span>${isSel ? "✖ রিমুভ" : `<svg fill="white" width="18px" height="18px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;display:inline-block;vertical-align:middle;margin-right:4px"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> কার্টে যোগ করুন`}</span>
             </button>
             <div class="prod-qty-ctrl ${isSel ? "show" : ""}" id="pqc-${p.id}">
               <button class="prod-qty-btn" onclick="chgQty(${p.id}, -1)">−</button>
@@ -2408,12 +2546,12 @@
         setSelected(id, !SELECTED[id]);
       }
       function chgQty(id, d) {
-  if (!SELECTED[id]) return;
-  SELECTED[id].qty = Math.max(1, SELECTED[id].qty + d);
-  document.getElementById('pqv-' + id).textContent = SELECTED[id].qty;
-  renderCheckoutGrid();
-  renderSummary();
-}
+        if (!SELECTED[id]) return;
+        SELECTED[id].qty = Math.max(1, SELECTED[id].qty + d);
+        document.getElementById("pqv-" + id).textContent = SELECTED[id].qty;
+        renderCheckoutGrid();
+        renderSummary();
+      }
       function chgItemQty(id, d) {
         if (!SELECTED[id]) return;
         SELECTED[id].qty = Math.max(1, SELECTED[id].qty + d);
@@ -2573,11 +2711,35 @@
         btn.disabled = true;
 
         setTimeout(() => {
-          btn.textContent = "অর্ডার করুন";
+          btn.innerHTML = '<svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>';
           btn.disabled = false;
           showOrderConfirmation(order);
+          resetOrderForm();
         }, 800);
       }
+
+      function resetOrderForm() {
+  // Form fields clear
+  ["fn", "ph", "ad"].forEach((id) => {
+    const el = document.getElementById(id);
+    el.value = "";
+    el.classList.remove("err");
+  });
+  ["fe", "pe", "ae"].forEach((id) =>
+    document.getElementById(id).classList.remove("show"),
+  );
+
+  // Cart reset (default: প্রথম বই ১টা)
+  SELECTED = { 1: { qty: 1 } };
+
+  // Delivery area reset (ঢাকার ভিতরে)
+  document.querySelector('input[name="ship"][value="in"]').checked = true;
+  setShip(60, "in");
+
+  renderProductGrid();
+  renderCheckoutGrid();
+  renderSummary();
+}
 
       function showOrderConfirmation(order) {
         document.getElementById("oc-order-number").textContent =
@@ -2657,9 +2819,8 @@
                 ${p.name}
               </h3>
               <div class="flex items-baseline gap-2">
-                <span class="text-lg font-extrabold text-[#af2031]">৳${p.price}</span>
-                ${p.orig ? `<span class="text-xs text-gray-400 line-through">৳${p.orig}</span>` : ""}
-              </div>
+  <span class="text-lg font-extrabold text-[#af2031]">৳${p.price}</span>
+</div>
             </div>
           </div>
           
@@ -2672,12 +2833,12 @@
               onclick="setSelected(${p.id}, true); closeBookDetails();"
               class="flex-1 bg-gradient-to-r from-[#e53955] to-[#b91c1c] text-white font-bold py-3.5 px-4 rounded-xl text-sm shadow-md hover:opacity-95 transition flex items-center justify-center gap-2"
             >
-              🛒 কার্টে যোগ করুন
+              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> কার্টে যোগ করুন
             </button>
             <button
               type="button"
               onclick="closeBookDetails()"
-              class="px-6 py-3.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl text-sm transition"
+              class="px-6 py-3.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl text-sm transition border border-black/10 shadow-sm"
             >
               বন্ধ করুন
             </button>
@@ -2690,6 +2851,9 @@
         document.getElementById("bookDetailOverlay").classList.remove("active");
         document.body.style.overflow = "";
       }
+
+      // Autoplay (muted) once the page has loaded
+      window.addEventListener("load", () => playDemoVideo());
 
       function playDemoVideo() {
         const wrap = document.getElementById("video-player");
