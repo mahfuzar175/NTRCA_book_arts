@@ -408,7 +408,7 @@
       }
       .book-detail-modal {
         width: 100%;
-        max-width: 560px;
+        max-width: 900px;
         max-height: 88vh;
         overflow-y: auto;
         background: #fff;
@@ -563,10 +563,12 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
+        transform: scale(1.05);
+
         transition: transform 0.4s;
       }
       .prod-card:hover .prod-img {
-        transform: scale(1.05);
+        transform: scale(1.28);
       }
       .prod-body {
         padding: 12px;
@@ -847,8 +849,8 @@
         transform: rotate(45deg);
       }
       .co-cart-img {
-        width: 56px;
-        height: 56px;
+        width: 72px;
+        height: 72px;
         object-fit: cover;
         border-radius: 6px;
         background: var(--g-50);
@@ -1194,8 +1196,8 @@
         z-index: 2;
       }
       .oi-img {
-        width: 42px;
-        height: 42px;
+        width: 54px;
+        height: 54px;
         object-fit: cover;
         border-radius: 6px;
         background: var(--g-50);
@@ -1496,24 +1498,82 @@
       }
       /* ===== Mobile readability ===== */
       @media (max-width: 767px) {
-        body { overflow-wrap: break-word; }
-        .hero-sec { padding-top: 20px !important; }
-        .hero-sec h1 { font-size: clamp(23px, 7vw, 32px) !important; line-height: 1.4 !important; text-wrap: balance; }
-        .hero-sec p { font-size: 15px !important; line-height: 1.7 !important; }
-        .hero-sec p > span { font-size: 16.5px !important; }
-        .hero-sec .float-badge { font-size: 13px !important; }
-        .hero-sec ul li { font-size: 13.5px !important; line-height: 1.5 !important; }
-        .sec-h2 { font-size: clamp(22px, 6.4vw, 28px) !important; line-height: 1.4 !important; text-wrap: balance; }
-        .sec-desc { font-size: 15px !important; line-height: 1.7 !important; }
-        .text-xs, .text-\[10px\], .text-\[11px\] { font-size: 13px !important; line-height: 1.6 !important; }
-        .prod-name, .co-prv { font-size: 13.5px !important; line-height: 1.5 !important; }
-        .prod-tag, .prod-hot, .co-cart-tag, .oi-tag, .oi-qty { font-size: 12px !important; }
-        .urgency-msg, .urgency-btn { font-size: 12px !important; }
-        input, textarea, select { font-size: 16px !important; }
+        body {
+          overflow-wrap: break-word;
+        }
+        .hero-sec {
+          padding-top: 20px !important;
+        }
+        .hero-sec h1 {
+          font-size: clamp(23px, 7vw, 32px) !important;
+          line-height: 1.4 !important;
+          text-wrap: balance;
+        }
+        .hero-sec p {
+          font-size: 15px !important;
+          line-height: 1.7 !important;
+        }
+        .hero-sec p > span {
+          font-size: 16.5px !important;
+        }
+        .hero-sec .float-badge {
+          font-size: 13px !important;
+        }
+        .hero-sec ul li {
+          font-size: 13.5px !important;
+          line-height: 1.5 !important;
+        }
+        .sec-h2 {
+          font-size: clamp(22px, 6.4vw, 28px) !important;
+          line-height: 1.4 !important;
+          text-wrap: balance;
+        }
+        .sec-desc {
+          font-size: 15px !important;
+          line-height: 1.7 !important;
+        }
+        .text-xs,
+        .text-\[10px\],
+        .text-\[11px\] {
+          font-size: 13px !important;
+          line-height: 1.6 !important;
+        }
+        .prod-name {
+          font-size: 13.5px !important;
+          line-height: 1.5 !important;
+        }
+        .co-prv {
+          font-size: 11px !important;
+          line-height: 1.5 !important;
+        }
+        .prod-tag,
+        .prod-hot,
+        .co-cart-tag,
+        .oi-tag,
+        .oi-qty {
+          font-size: 12px !important;
+        }
+        .urgency-msg,
+        .urgency-btn {
+          font-size: 12px !important;
+        }
+        input,
+        textarea,
+        select {
+          font-size: 16px !important;
+        }
       }
       @media (max-width: 359px) {
-        .hero-sec ul li { font-size: 12.5px !important; }
-        .urgency-msg, .urgency-btn { font-size: 11px !important; }
+        .hero-sec ul li {
+          font-size: 12.5px !important;
+        }
+        .urgency-msg,
+        .urgency-btn {
+          font-size: 11px !important;
+        }
+        .co-prv {
+          font-size: 10px !important;
+        }
       }
     </style>
   </head>
@@ -1543,171 +1603,205 @@
 
     <!-- ============ HERO (Video on Right, Text on Left, Order Button under Text) ============ -->
     <div class="bg-gradient-to-b from-white via-[#fff8f7] to-[#fef0ee]">
-    <section class="hero-sec max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pb-16">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <!-- Left Column: Text & Order Button -->
-        <div class="lg:col-span-6 text-center lg:text-left order-last lg:order-first">
-          <span
-            class="inline-flex items-center gap-1.5 bg-[#fef0ee] text-[#af2031] px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold border border-[#f9d7d3] mb-3 shadow-sm float-badge"
-          >
-            ১৯তম শিক্ষক নিবন্ধন পরীক্ষা প্রস্তুতি
-          </span>
-          <h1
-            class="text-[21px] min-[400px]:text-2xl sm:text-4xl md:text-5xl font-extrabold leading-snug sm:leading-tight text-[#140a08] mb-3"
-          >
-            আপনি কি এবারই প্রথম NTRCA পরীক্ষা দিচ্ছেন?
-          </h1>
-          <p
-            class="text-gray-700 font-medium text-[13px] min-[400px]:text-sm sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-3 leading-relaxed"
+      <section
+        class="hero-sec max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pb-16"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left Column: Text & Order Button -->
+          <div
+            class="lg:col-span-6 text-center lg:text-left order-last lg:order-first"
           >
             <span
-              class="font-extrabold text-[#af2031] text-[15px] min-[400px]:text-base sm:text-xl"
-              >মানবিক ও সামাজিক বিভাগের</span
+              class="inline-flex items-center gap-1.5 bg-[#fef0ee] text-[#af2031] px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold border border-[#f9d7d3] mb-3 shadow-sm float-badge"
             >
-            Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের
-            জন্য সম্পূর্ণ প্রস্তুতি একসাথে ১০টি বই নিয়ে।
-          </p>
-          <p
-            class="text-gray-600 text-[12px] min-[400px]:text-[12.5px] sm:text-base max-w-2xl mx-auto lg:mx-0 mb-4 leading-relaxed"
-          >
-            প্রথমবার পরীক্ষা দিতে গেলে কোথা থেকে শুরু করবেন, কোন বই পড়বেন, তা
-            নিয়ে দ্বিধা থাকা স্বাভাবিক। তাই স্কুল ও কলেজ পর্যায়ের বিষয়ভিত্তিক
-            বইগুলো এক জায়গায় সাজানো হয়েছে। আপনার বিষয় অনুযায়ী একটি বই অথবা
-            পুরো সেট বেছে নিতে পারবেন।
-          </p>
-
-          <div
-            class="grid grid-cols-2 gap-x-2 min-[400px]:gap-x-3 max-w-2xl mx-auto lg:mx-0 mb-6 sm:mb-8 text-left text-[11.5px] min-[400px]:text-[12.5px] sm:text-base font-semibold text-gray-800 leading-snug"
-          >
-            <ul class="flex flex-col gap-2.5 sm:gap-3">
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> অধ্যায়ভিত্তিক
-                বিশ্লেষণধর্মী আলোচনা
-              </li>
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> গুরুত্বপূর্ণ MCQ
-                সংযোজন
-              </li>
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> স্কুল ও কলেজ
-                পর্যায়ের বই
-              </li>
-            </ul>
-            <ul class="flex flex-col gap-2.5 sm:gap-3">
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> প্রতিটি বই
-                আলাদাভাবে অর্ডারের সুযোগ
-              </li>
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> সারা বাংলাদেশে
-                ডেলিভারি
-              </li>
-              <li class="flex gap-1.5 sm:gap-2">
-                <span class="text-[#cd2a3d] shrink-0">✔</span> বই হাতে পেয়ে মূল্য
-                পরিশোধ
-              </li>
-            </ul>
-          </div>
-
-          <div class="mb-4 w-full max-w-md mx-auto lg:mx-0">
-            <a
-              href="#order-form"
-              class="pulse-cta flex items-center justify-center gap-2 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl w-full bg-gradient-to-r from-[#d4304a] to-[#af2031]"
+              ১৯তম শিক্ষক নিবন্ধন পরীক্ষা প্রস্তুতি
+            </span>
+            <h1
+              class="text-[21px] min-[400px]:text-2xl sm:text-4xl md:text-5xl font-extrabold leading-snug sm:leading-tight text-[#140a08] mb-3"
             >
-              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> এখনই অর্ডার করুন
-            </a>
-          </div>
-
-          <div class="flex gap-3 w-full max-w-md mx-auto lg:mx-0">
-            <a
-              href="tel:09644433302"
-              class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white text-gray-800 border border-gray-200 shadow-sm transition hover:bg-black hover:text-white hover:border-black"
+              আপনি কি এবারই প্রথম NTRCA পরীক্ষা দিচ্ছেন?
+            </h1>
+            <p
+              class="text-gray-700 font-medium text-[13px] min-[400px]:text-sm sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-3 leading-relaxed"
             >
-              📞 ফোন করুন
-            </a>
-            <a
-              href="https://wa.me/8801896060865"
-              target="_blank"
-              rel="noopener"
-              class="bg-white text-green-600 border border-green-200 font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 shadow-sm transition hover:bg-green-600 hover:text-white hover:border-green-600"
+              <span
+                class="font-extrabold text-[#af2031] text-[15px] min-[400px]:text-base sm:text-xl"
+                >মানবিক ও সামাজিক বিভাগের</span
+              >
+              Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের জন্য সম্পূর্ণ প্রস্তুতি
+              একসাথে ১০টি বই নিয়ে।
+            </p>
+            <p
+              class="text-gray-600 text-[12px] min-[400px]:text-[12.5px] sm:text-base max-w-2xl mx-auto lg:mx-0 mb-4 leading-relaxed"
             >
-              <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
-              হোয়াটসঅ্যাপ
-            </a>
-          </div>
-        </div>
+              প্রথমবার পরীক্ষা দিতে গেলে কোথা থেকে শুরু করবেন, কোন বই পড়বেন, তা
+              নিয়ে দ্বিধা থাকা স্বাভাবিক। তাই স্কুল ও কলেজ পর্যায়ের
+              বিষয়ভিত্তিক বইগুলো এক জায়গায় সাজানো হয়েছে। আপনার বিষয়
+              অনুযায়ী একটি বই অথবা পুরো সেট বেছে নিতে পারবেন।
+            </p>
 
-        <!-- Right Column: Video / Book Preview -->
-        <div class="lg:col-span-6 w-full order-first lg:order-last">
-          <div
-            id="video-player"
-            class="w-full aspect-video rounded-2xl relative overflow-hidden bg-gray-900 shadow-xl border border-gray-200 cursor-pointer group"
-            onclick="playDemoVideo()"
-          >
-            <img
-              src="https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/hero_arts.webp"
-              alt="NTRCA মানবিক বিভাগ বই সেট"
-              class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500"
-            />
             <div
-              class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition flex items-center justify-center"
+              class="grid grid-cols-2 gap-x-2 min-[400px]:gap-x-3 max-w-2xl mx-auto lg:mx-0 mb-6 sm:mb-8 text-left text-[11.5px] min-[400px]:text-[12.5px] sm:text-base font-semibold text-gray-800 leading-snug"
             >
-              <div
-                class="w-20 h-20 rounded-full bg-white text-[#cd2a3d] flex items-center justify-center shadow-2xl transition transform group-hover:scale-110"
+              <ul class="flex flex-col gap-2.5 sm:gap-3">
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> অধ্যায়ভিত্তিক
+                  বিশ্লেষণধর্মী আলোচনা
+                </li>
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> গুরুত্বপূর্ণ
+                  MCQ সংযোজন
+                </li>
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> স্কুল ও কলেজ
+                  পর্যায়ের বই
+                </li>
+              </ul>
+              <ul class="flex flex-col gap-2.5 sm:gap-3">
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> প্রতিটি বই
+                  আলাদাভাবে অর্ডারের সুযোগ
+                </li>
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> সারা বাংলাদেশে
+                  ডেলিভারি
+                </li>
+                <li class="flex gap-1.5 sm:gap-2">
+                  <span class="text-[#cd2a3d] shrink-0">✔</span> বই হাতে পেয়ে
+                  মূল্য পরিশোধ
+                </li>
+              </ul>
+            </div>
+
+            <div class="mb-4 w-full max-w-md mx-auto lg:mx-0">
+              <a
+                href="#order-form"
+                class="pulse-cta flex items-center justify-center gap-2 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl w-full bg-gradient-to-r from-[#d4304a] to-[#af2031]"
               >
                 <svg
-                  width="28"
-                  height="28"
+                  fill="white"
+                  width="22px"
+                  height="22px"
                   viewBox="0 0 24 24"
-                  fill="currentColor"
-                  class="ml-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  style="flex-shrink: 0"
                 >
-                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  <path
+                    d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+                  />
                 </svg>
-              </div>
+                এখনই অর্ডার করুন
+              </a>
             </div>
+
+            <div class="flex gap-3 w-full max-w-md mx-auto lg:mx-0">
+              <a
+                href="tel:09644433302"
+                class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white text-gray-800 border border-gray-200 shadow-sm transition hover:bg-black hover:text-white hover:border-black"
+              >
+                📞 ফোন করুন
+              </a>
+              <a
+                href="https://wa.me/8801896060865"
+                target="_blank"
+                rel="noopener"
+                class="bg-white text-green-600 border border-green-200 font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 shadow-sm transition hover:bg-green-600 hover:text-white hover:border-green-600"
+              >
+                <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
+                হোয়াটসঅ্যাপ
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Video / Book Preview -->
+          <div class="lg:col-span-6 w-full order-first lg:order-last">
             <div
-              class="absolute bottom-4 left-4 right-4 text-center text-white font-bold text-sm md:text-base bg-black/60 py-2.5 rounded-xl backdrop-blur-sm"
+              id="video-player"
+              class="w-full aspect-video rounded-2xl relative overflow-hidden bg-gray-900 shadow-xl border border-gray-200 cursor-pointer group"
+              onclick="playDemoVideo()"
             >
-              ▶ বই সেটটির ভিডিও রিভিউ দেখতে ক্লিক করুন
+              <img
+                src="https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Arts/hero_arts.webp"
+                alt="NTRCA মানবিক বিভাগ বই সেট"
+                class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500"
+              />
+              <div
+                class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition flex items-center justify-center"
+              >
+                <div
+                  class="w-20 h-20 rounded-full bg-white text-[#cd2a3d] flex items-center justify-center shadow-2xl transition transform group-hover:scale-110"
+                >
+                  <svg
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="ml-1"
+                  >
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                </div>
+              </div>
+              <div
+                class="absolute bottom-4 left-4 right-4 text-center text-white font-bold text-sm md:text-base bg-black/60 py-2.5 rounded-xl backdrop-blur-sm"
+              >
+                ▶ বই সেটটির ভিডিও রিভিউ দেখতে ক্লিক করুন
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
     </div>
 
     <div class="bg-[#fef0ee]">
-    <div class="bg-white rounded-t-[28px] sm:rounded-t-[44px] border-t border-[#f9d7d3] shadow-[0_-10px_30px_-18px_rgba(175,32,49,0.25)]">
-    <!-- ============ BOOK PRODUCTS GRID ============ -->
-    <section id="items" class="pt-10 sm:pt-12 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="sec-title-wrap">
-        <span
-          class="inline-block bg-[#fef0ee] text-[#af2031] text-xs font-bold px-4 py-1.5 rounded-full border border-[#f9d7d3] mb-2"
-          >বই সেট ও একক বই</span
-        >
-        <h2 class="sec-h2">মানবিক বিভাগের <span>১০টি বিষয়ভিত্তিক বই</span></h2>
-        <p class="sec-desc">
-          প্রয়োজন অনুযায়ী একটি, একাধিক বা সম্পূর্ণ সেট বেছে নিন। প্রতিটি বই
-          আলাদাভাবেও অর্ডার করা যাবে।
-        </p>
-      </div>
       <div
-        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6"
-        id="products-grid"
-      ></div>
-    </section>
-    </div>
+        class="bg-white rounded-t-[28px] sm:rounded-t-[44px] border-t border-[#f9d7d3] shadow-[0_-10px_30px_-18px_rgba(175,32,49,0.25)]"
+      >
+        <!-- ============ BOOK PRODUCTS GRID ============ -->
+        <section
+          id="items"
+          class="pt-10 sm:pt-12 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+        >
+          <div class="sec-title-wrap">
+            <span
+              class="inline-block bg-[#fef0ee] text-[#af2031] text-xs font-bold px-4 py-1.5 rounded-full border border-[#f9d7d3] mb-2"
+              >বই সেট ও একক বই</span
+            >
+            <h2 class="sec-h2">
+              মানবিক বিভাগের <span>১০টি বিষয়ভিত্তিক বই</span>
+            </h2>
+            <p class="sec-desc">
+              প্রয়োজন অনুযায়ী একটি, একাধিক বা সম্পূর্ণ সেট বেছে নিন। প্রতিটি
+              বই আলাদাভাবেও অর্ডার করা যাবে।
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6"
+            id="products-grid"
+          ></div>
+        </section>
+      </div>
     </div>
 
     <!-- ============ INTRO DESCRIPTION ============ -->
     <section
       class="py-12 sm:py-16 px-4"
-      style="background: linear-gradient(135deg, #7a1829 0%, #af2031 55%, #cd2a3d 100%);"
+      style="
+        background: linear-gradient(
+          135deg,
+          #7a1829 0%,
+          #af2031 55%,
+          #cd2a3d 100%
+        );
+      "
     >
-      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+      >
         <!-- Left: Heading -->
-        <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:self-start text-center lg:text-left">
+        <div
+          class="lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:self-start text-center lg:text-left"
+        >
           <span
             class="inline-block bg-white/15 text-white border border-white/30 text-xs font-bold px-4 py-1.5 rounded-full mb-4"
             >প্রথমবার পরীক্ষার্থীদের জন্য</span
@@ -1720,7 +1814,9 @@
         </div>
 
         <!-- Right: Points -->
-        <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 lg:self-stretch flex flex-col gap-3">
+        <div
+          class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:row-span-2 lg:self-stretch flex flex-col gap-3"
+        >
           <div
             class="flex-1 flex items-center gap-3 bg-white/10 border border-white/20 rounded-2xl p-4 backdrop-blur-sm transition-all duration-300 hover:border-white hover:shadow-[0_0_0_2px_rgba(255,255,255,0.35)]"
           >
@@ -1728,8 +1824,11 @@
               class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
               >১</span
             >
-            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
-              আপনি হয়তো NTRCA পরীক্ষা এবারই প্রথম দিবেন? আপনার সেগমেন্টে Subjective ভালো বই খুঁজছেন কি?
+            <p
+              class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed"
+            >
+              আপনি হয়তো NTRCA পরীক্ষা এবারই প্রথম দিবেন? আপনার সেগমেন্টে
+              Subjective ভালো বই খুঁজছেন কি?
             </p>
           </div>
           <div
@@ -1739,8 +1838,11 @@
               class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
               >২</span
             >
-            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
-              আপনি যদি এবারের মানবিক বিভাগের প্রার্থী হয়ে থাকেন, তাহলে এই বইগুলো থেকে আপনার বইটি বেছে নিতে হবে।
+            <p
+              class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed"
+            >
+              আপনি যদি এবারের মানবিক বিভাগের প্রার্থী হয়ে থাকেন, তাহলে এই
+              বইগুলো থেকে আপনার বইটি বেছে নিতে হবে।
             </p>
           </div>
           <div
@@ -1750,38 +1852,56 @@
               class="w-9 h-9 rounded-full bg-white text-[#af2031] font-extrabold flex items-center justify-center flex-shrink-0"
               >৩</span
             >
-            <p class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed">
-              NTRCA পরীক্ষার পদ্ধতি (MCQ নাকি Written) এখনো চূড়ান্ত হয়নি। তাই উভয় পদ্ধতির প্রস্তুতির জন্য সৃজনশীল ও Subjective মানের বই সংগ্রহে রাখুন।
+            <p
+              class="text-white/95 font-semibold text-sm sm:text-base leading-relaxed"
+            >
+              NTRCA পরীক্ষার পদ্ধতি (MCQ নাকি Written) এখনো চূড়ান্ত হয়নি। তাই
+              উভয় পদ্ধতির প্রস্তুতির জন্য সৃজনশীল ও Subjective মানের বই সংগ্রহে
+              রাখুন।
             </p>
           </div>
         </div>
 
-      <!-- Order + Call + WhatsApp -->
-      <div class="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end w-full max-w-md mx-auto lg:mx-0">
-        <a
-          href="#order-form"
-          class="pulse-cta flex items-center justify-center gap-2 bg-gradient-to-r from-[#eb4d46] to-[#cd2a3d] text-white font-extrabold text-lg px-8 py-4 rounded-xl border border-white/50 shadow-xl w-full"
+        <!-- Order + Call + WhatsApp -->
+        <div
+          class="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end w-full max-w-md mx-auto lg:mx-0"
         >
-          <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> এখনই অর্ডার করুন
-        </a>
-        <div class="flex gap-3 mt-3">
           <a
-            href="tel:09644433302"
-            class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
+            href="#order-form"
+            class="pulse-cta flex items-center justify-center gap-2 bg-gradient-to-r from-[#eb4d46] to-[#cd2a3d] text-white font-extrabold text-lg px-8 py-4 rounded-xl border border-white/50 shadow-xl w-full"
           >
-            📞 ফোন করুন
+            <svg
+              fill="white"
+              width="22px"
+              height="22px"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+              style="flex-shrink: 0"
+            >
+              <path
+                d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+              />
+            </svg>
+            এখনই অর্ডার করুন
           </a>
-          <a
-            href="https://wa.me/8801896060865"
-            target="_blank"
-            rel="noopener"
-            class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
-          >
-            <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
-            হোয়াটসঅ্যাপ
-          </a>
+          <div class="flex gap-3 mt-3">
+            <a
+              href="tel:09644433302"
+              class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
+            >
+              📞 ফোন করুন
+            </a>
+            <a
+              href="https://wa.me/8801896060865"
+              target="_blank"
+              rel="noopener"
+              class="font-bold px-4 py-3.5 rounded-xl flex items-center justify-center gap-2 flex-1 bg-white/10 text-white border border-white/30 backdrop-blur-sm transition hover:bg-white/20 hover:border-white/50"
+            >
+              <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
+              হোয়াটসঅ্যাপ
+            </a>
+          </div>
         </div>
-      </div>
       </div>
     </section>
 
@@ -1793,21 +1913,38 @@
             MCQ হোক বা লিখিত <span>প্রস্তুতি রাখুন নিশ্চিত</span>
           </h2>
           <p class="sec-desc">
-            পরীক্ষার ধরন যাই হোক, সৃজনশীল প্রশ্নে দক্ষতাই সবচেয়ে নিরাপদ প্রস্তুতি।
+            পরীক্ষার ধরন যাই হোক, সৃজনশীল প্রশ্নে দক্ষতাই সবচেয়ে নিরাপদ
+            প্রস্তুতি।
           </p>
         </div>
         <div
           class="grid grid-cols-2 md:grid-cols-4 gap-4"
           id="features-grid"
         ></div>
-
       </div>
     </section>
 
     <!-- ============ CHECKOUT SECTION ============ -->
     <div id="Checkout">
       <div class="co-wrap" id="order-form">
-        <h2 class="co-heading" style="display:flex;align-items:center;gap:8px"><svg fill="#cd2a3d" width="26px" height="26px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> আপনার বই সমূহ নির্বাচন করুন</h2>
+        <h2
+          class="co-heading"
+          style="display: flex; align-items: center; gap: 8px"
+        >
+          <svg
+            fill="#cd2a3d"
+            width="26px"
+            height="26px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            style="flex-shrink: 0"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            />
+          </svg>
+          আপনার বই সমূহ নির্বাচন করুন
+        </h2>
         <p class="co-sub">
           যে বইগুলো নিতে চান সিলেক্ট করুন বা টিক চিহ্ন দিন, তারপর নিচে ডেলিভারি
           ঠিকানা পূরণ করুন।
@@ -1965,7 +2102,19 @@
             </p>
 
             <button class="co-btn" id="pb" onclick="placeOrder()">
-              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
+              <svg
+                fill="white"
+                width="22px"
+                height="22px"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                style="flex-shrink: 0"
+              >
+                <path
+                  d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+                />
+              </svg>
+              অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
             </button>
           </div>
         </div>
@@ -2060,7 +2209,19 @@
           onclick="scrollToOrder()"
           class="sticky-order-btn pulse-cta text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 bg-gradient-to-r from-[#d4304a] to-[#af2031]"
         >
-          <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন
+          <svg
+            fill="white"
+            width="22px"
+            height="22px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            style="flex-shrink: 0"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            />
+          </svg>
+          অর্ডার করুন
         </button>
       </div>
     </div>
@@ -2711,7 +2872,8 @@
         btn.disabled = true;
 
         setTimeout(() => {
-          btn.innerHTML = '<svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>';
+          btn.innerHTML =
+            '<svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>';
           btn.disabled = false;
           showOrderConfirmation(order);
           resetOrderForm();
@@ -2719,27 +2881,27 @@
       }
 
       function resetOrderForm() {
-  // Form fields clear
-  ["fn", "ph", "ad"].forEach((id) => {
-    const el = document.getElementById(id);
-    el.value = "";
-    el.classList.remove("err");
-  });
-  ["fe", "pe", "ae"].forEach((id) =>
-    document.getElementById(id).classList.remove("show"),
-  );
+        // Form fields clear
+        ["fn", "ph", "ad"].forEach((id) => {
+          const el = document.getElementById(id);
+          el.value = "";
+          el.classList.remove("err");
+        });
+        ["fe", "pe", "ae"].forEach((id) =>
+          document.getElementById(id).classList.remove("show"),
+        );
 
-  // Cart reset (default: প্রথম বই ১টা)
-  SELECTED = { 1: { qty: 1 } };
+        // Cart reset (default: প্রথম বই ১টা)
+        SELECTED = { 1: { qty: 1 } };
 
-  // Delivery area reset (ঢাকার ভিতরে)
-  document.querySelector('input[name="ship"][value="in"]').checked = true;
-  setShip(60, "in");
+        // Delivery area reset (ঢাকার ভিতরে)
+        document.querySelector('input[name="ship"][value="in"]').checked = true;
+        setShip(60, "in");
 
-  renderProductGrid();
-  renderCheckoutGrid();
-  renderSummary();
-}
+        renderProductGrid();
+        renderCheckoutGrid();
+        renderSummary();
+      }
 
       function showOrderConfirmation(order) {
         document.getElementById("oc-order-number").textContent =
@@ -2809,41 +2971,52 @@
             : "";
 
         document.getElementById("bookDetailContent").innerHTML = `
-          <div class="flex flex-col sm:flex-row gap-4 items-start mb-4">
-            <img src="${p.img}" alt="${p.name}" class="w-28 h-28 sm:w-32 sm:h-32 object-cover rounded-xl border border-gray-200 bg-[#fef0ee] flex-shrink-0 shadow-sm mx-auto sm:mx-0" />
-            <div>
-              <span class="inline-block bg-[#fef0ee] text-[#af2031] text-xs font-bold px-3 py-1 rounded-full mb-2 border border-[#f9d7d3]">
-                ${p.tag}
-              </span>
-              <h3 class="text-base sm:text-lg font-extrabold text-[#140a08] leading-snug mb-2">
-                ${p.name}
-              </h3>
-              <div class="flex items-baseline gap-2">
-  <span class="text-lg font-extrabold text-[#af2031]">৳${p.price}</span>
-</div>
-            </div>
-          </div>
-          
-          ${p.desc ? `<p class="text-xs sm:text-sm text-gray-700 leading-relaxed mb-4">${p.desc}</p>` : ""}
-          ${featList}
+  <div class="flex flex-col md:flex-row gap-5 md:gap-8">
 
-          <div class="pt-4 border-t border-gray-100 flex gap-3">
-            <button
-              type="button"
-              onclick="setSelected(${p.id}, true); closeBookDetails();"
-              class="flex-1 bg-gradient-to-r from-[#e53955] to-[#b91c1c] text-white font-bold py-3.5 px-4 rounded-xl text-sm shadow-md hover:opacity-95 transition flex items-center justify-center gap-2"
-            >
-              <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> কার্টে যোগ করুন
-            </button>
-            <button
-              type="button"
-              onclick="closeBookDetails()"
-              class="px-6 py-3.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl text-sm transition border border-black/10 shadow-sm"
-            >
-              বন্ধ করুন
-            </button>
-          </div>
-        `;
+    <!-- বাম পাশ: বড় ছবি -->
+<div class="md:w-1/2 flex-shrink-0 md:self-start md:sticky md:top-0">
+  <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm bg-[#e9e9e9]">
+    <img src="${p.img}" alt="${p.name}"
+      class="w-full aspect-square object-cover"
+      style="transform: scale(1.3); transform-origin: 50% 62%;" />
+  </div>
+</div>
+
+    <!-- ডান পাশ: ডিটেইলস -->
+    <div class="md:w-1/2 min-w-0">
+      <span class="inline-block bg-[#fef0ee] text-[#af2031] text-xs font-bold px-3 py-1 rounded-full mb-2 border border-[#f9d7d3]">
+        ${p.tag}
+      </span>
+      <h3 class="text-base sm:text-lg font-extrabold text-[#140a08] leading-snug mb-2 pr-8">
+        ${p.name}
+      </h3>
+      <div class="flex items-baseline gap-2 mb-3">
+        <span class="text-xl font-extrabold text-[#af2031]">৳${p.price}</span>
+      </div>
+
+      ${p.desc ? `<p class="text-xs sm:text-sm text-gray-700 leading-relaxed mb-4">${p.desc}</p>` : ""}
+      ${featList}
+
+      <div class="pt-4 border-t border-gray-100 flex gap-3">
+        <button
+          type="button"
+          onclick="setSelected(${p.id}, true); closeBookDetails();"
+          class="flex-1 bg-gradient-to-r from-[#e53955] to-[#b91c1c] text-white font-bold py-3.5 px-4 rounded-xl text-sm shadow-md hover:opacity-95 transition flex items-center justify-center gap-2"
+        >
+          <svg fill="white" width="22px" height="22px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"/></svg> কার্টে যোগ করুন
+        </button>
+        <button
+          type="button"
+          onclick="closeBookDetails()"
+          class="px-6 py-3.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl text-sm transition border border-black/10 shadow-sm"
+        >
+          বন্ধ করুন
+        </button>
+      </div>
+    </div>
+
+  </div>
+`;
         document.getElementById("bookDetailOverlay").classList.add("active");
         document.body.style.overflow = "hidden";
       }
